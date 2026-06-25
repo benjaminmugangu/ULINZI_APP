@@ -1,0 +1,68 @@
+\chapter*{Introduction générale}
+\addcontentsline{toc}{chapter}{Introduction générale}
+
+\section{Contexte/Généralités sur le thème}
+Dans un monde en pleine urbanisation, la sécurité urbaine représente un enjeu majeur, notamment dans les zones sensibles ou en développement comme la ville de Goma, en République Démocratique du Congo. Face à l'accroissement de la population, à la complexité croissante des dynamiques sociales et à la recrudescence de phénomènes criminels, les dispositifs classiques de sécurité peinent à garantir une protection efficace et proactive des citoyens. Les patrouilles de sécurité, bien que fondamentales, sont encore trop souvent guidées de manière statique, non optimisée, et peu traçable.
+
+Aujourd’hui, les avancées technologiques offrent des leviers puissants pour repenser les stratégies sécuritaires. L’intelligence artificielle, notamment l’apprentissage par renforcement, permet de créer des agents capables de s’adapter à un environnement urbain dynamique. En parallèle, la Blockchain garantit la transparence, l’immutabilité et la traçabilité des opérations, deux exigences essentielles dans le domaine de la sécurité. Combinées à une application web, ces technologies permettent de créer une plateforme moderne, interactive et intelligente, capable d’optimiser la planification, l’exécution et la supervision des patrouilles urbaines.
+
+\section{Identification du problème et questions de recherche}
+Malgré l’existence de brigades de sécurité à Goma, plusieurs défis persistent : absence de planification stratégique, mauvaise couverture des zones sensibles, absence de suivi numérique des missions de patrouille, manque de coordination, etc. De plus, aucun système intelligent n’est actuellement utilisé pour recommander ou optimiser les trajets des patrouilles.
+
+Ces constats soulèvent les questions suivantes :
+\begin{itemize}
+    \item Comment améliorer l’efficacité des patrouilles urbaines à Goma grâce à l’intelligence artificielle ?
+    \item De quelle manière une application peut-elle recommander des itinéraires optimaux selon des critères évolutifs (heures, zones à risques, événements…) ?
+    \item Comment la blockchain peut-elle garantir la traçabilité des actions de sécurité et renforcer la confiance des citoyens ?
+\end{itemize}
+
+\section{Formulation des hypothèses}
+Ce mémoire repose sur les hypothèses suivantes :
+\begin{itemize}
+    \item Il est possible de modéliser les patrouilles urbaines comme un environnement d’apprentissage par renforcement.
+    \item L'utilisation de la Blockchain peut garantir l'intégrité, la transparence et la vérifiabilité des actions de sécurité enregistrées.
+    \item Une application web centralisée peut servir de système de commande intelligent, ergonomique et sécurisé pour les agents comme pour les responsables.
+\end{itemize}
+
+\section{Choix et intérêt du sujet}
+Ce sujet s’inscrit dans un double contexte : celui de la digitalisation de la sécurité publique, et celui de la valorisation des technologies émergentes pour des applications concrètes à fort impact sociétal. Il revêt un intérêt particulier non seulement pour la communauté scientifique (car peu d’études allient IA + blockchain dans un contexte de sécurité urbaine africaine), mais également pour les autorités locales, les services de sécurité et les citoyens de Goma.
+
+\section{Énoncé des objectifs de recherche}
+Face aux défis présentés dans notre problématique, ce travail vise les objectifs suivants :
+
+\subsection{L’objectif général}
+L’objectif général de ce travail est de concevoir et développer une application web intelligente permettant l’optimisation des patrouilles de sécurité urbaine à Goma, basée sur l’apprentissage par renforcement et sécurisée via la technologie Blockchain.
+
+\subsection{Les objectifs spécifiques}
+Les objectifs de ce travail sont : 
+\begin{itemize}
+    \item Étudier les modèles d’apprentissage par renforcement adaptés à la planification de trajets.
+    \item Développer une architecture logicielle modulaire pour supporter le frontend, l’IA, et la blockchain.
+    \item Proposer un moteur de décision capable de suggérer des itinéraires optimaux.
+    \item Implémenter un mécanisme de traçabilité des missions basé sur des contrats intelligents (Smart Contracts).
+    \item Tester et évaluer les performances du système sur un scénario simulé de la ville de Goma.
+\end{itemize}
+
+\section{Méthodologie et délimitation du travail}
+\subsection{Méthodologie de recherche}
+La démarche suivie est expérimentale et déductive. Elle comprend une revue de littérature, une modélisation théorique du problème (environnement de RL, données, logiques de sécurité), puis une conception technique (frontend + backend), suivie d’une mise en œuvre, tests utilisateurs et analyse des résultats. L’environnement technologique comprend :
+\begin{itemize}
+    \item \textbf{Frontend} : React/Next.js
+    \item \textbf{Backend} : FastAPI
+    \item \textbf{IA} : Python (Gym + Stable-Baselines3)
+    \item \textbf{Blockchain} : Smart Contracts (Polygon / Ethereum Testnet)
+    \item \textbf{Simulation} : SUMO (Simulation of Urban MObility)
+\end{itemize}
+
+\subsection{Délimitation du travail}
+Le travail est centré sur la conception et l’implémentation du prototype fonctionnel, sans viser un déploiement final auprès des autorités locales. La simulation des trajets sera limitée à quelques quartiers de Goma simulés dans l’environnement virtuel (SUMO). La blockchain utilisée sera déployée en environnement test.
+
+\section{Subdivision du travail}
+Ce mémoire est structuré autour de quatre chapitres principaux :
+\begin{itemize}
+    \item \textbf{Le Chapitre I} expose l’état de l’art sur la sécurité urbaine, l’IA et la blockchain.
+    \item \textbf{Le Chapitre II} traite de l’analyse du besoin, de la modélisation et des choix technologiques.
+    \item \textbf{Le Chapitre III} détaille la mise en œuvre technique de l’application.
+    \item \textbf{Le Chapitre IV} est dédié à la validation, aux tests et à l’analyse critique du système.
+\end{itemize}
+Enfin, une conclusion générale résumera les apports, les limites, et les perspectives du projet.
